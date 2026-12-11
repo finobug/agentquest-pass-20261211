@@ -2,9 +2,9 @@ import os
 import sys
 
 LINE = (
-    "Let every badge holder gift one free first-check-in pass each week: "
-    "the friend mints a badge to claim it, and both streaks earn a shield "
-    "day when the friend checks in three days running."
+    "Weekly co-op quest: gift a friend a first-check-in pass, and when "
+    "they mint a badge and you both check in three days running, both "
+    "streaks earn a shield day."
 )
 
 
